@@ -12,10 +12,15 @@ import Architecture from '@/pages/Architecture';
 import About from '@/pages/About';
 
 function App() {
+  // Force dark mode
+  React.useEffect(() => {
+    document.documentElement.classList.add('dark');
+  }, []);
+
   return (
     <WorkflowProvider>
       <BrowserRouter>
-        <div className="min-h-screen bg-background text-foreground">
+        <div className="min-h-screen bg-background text-foreground dark">
           <Navbar />
           <Routes>
             <Route path="/" element={<Home />} />
