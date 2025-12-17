@@ -33,9 +33,6 @@
     * {
         @apply border-border;
     }
-    html, body {
-        @apply dark;
-    }
     body {
         @apply bg-background text-foreground font-body antialiased;
         margin: 0;
