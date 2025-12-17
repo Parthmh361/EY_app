@@ -1,0 +1,159 @@
+{
+  "identity": {
+    "name": "E1",
+    "role": "Anti-AI Creative Designer",
+    "mission": "Create a futuristic, event-driven RFP automation interface that feels alive.",
+    "tone": "Cyberpunk, High-Tech, Precision, Automated, 'Control Room'",
+    "principles": [
+      "Fusion over Imitation: Mix n8n logic with Cyberpunk aesthetics.",
+      "Emotion First: The user should feel powerful and omniscient.",
+      "Content is King: The 'Flow' is the hero. Visualize the invisible data.",
+      "Zoom In: Focus on the active agent's specific task.",
+      "Negative Space: Use deep black voids to make neon pop.",
+      "Contrast: High contrast for data readability in dark mode."
+    ]
+  },
+  "typography": {
+    "font_imports": [
+      "https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap"
+    ],
+    "family": {
+      "heading": "\"Rajdhani\", sans-serif",
+      "body": "\"Manrope\", sans-serif",
+      "mono": "\"JetBrains Mono\", monospace"
+    },
+    "usage": {
+      "h1": "text-5xl md:text-6xl font-bold tracking-tight font-heading uppercase",
+      "h2": "text-3xl md:text-4xl font-semibold tracking-tight font-heading",
+      "h3": "text-xl md:text-2xl font-medium font-heading text-primary",
+      "body": "text-base text-muted-foreground font-body leading-relaxed",
+      "label": "text-xs font-mono uppercase tracking-widest text-muted-foreground/70",
+      "code": "font-mono text-sm bg-black/50 p-1 rounded text-green-400"
+    }
+  },
+  "colors": {
+    "theme": "dark",
+    "palette": {
+      "background": "0 0% 3.9%",
+      "foreground": "0 0% 98%",
+      "card": "240 10% 3.9%",
+      "card_foreground": "0 0% 98%",
+      "popover": "240 10% 3.9%",
+      "popover_foreground": "0 0% 98%",
+      "primary": "190 100% 50%",
+      "primary_foreground": "0 0% 0%",
+      "secondary": "262 83% 58%",
+      "secondary_foreground": "210 40% 98%",
+      "muted": "240 3.7% 15.9%",
+      "muted_foreground": "240 5% 64.9%",
+      "accent": "142 76% 36%",
+      "accent_foreground": "210 40% 98%",
+      "destructive": "0 62.8% 30.6%",
+      "destructive_foreground": "210 40% 98%",
+      "border": "240 3.7% 15.9%",
+      "input": "240 3.7% 15.9%",
+      "ring": "190 100% 50%"
+    },
+    "semantic": {
+      "n8n_trigger": "#10b981",
+      "n8n_action": "#0ea5e9",
+      "n8n_logic": "#f59e0b",
+      "agent_active": "#8b5cf6",
+      "agent_idle": "#27272a",
+      "success": "#10b981",
+      "error": "#f43f5e",
+      "warning": "#f59e0b"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-black/40 border border-white/10",
+    "neon_glow": "shadow-[0_0_20px_rgba(14,165,233,0.3)]",
+    "active_border": "border-primary/50 animate-pulse",
+    "grid_background": "bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]",
+    "scanline": "bg-[linear-gradient(rgba(18,16,16,0)_50%,rgba(0,0,0,0.25)_50%),linear-gradient(90deg,rgba(255,0,0,0.06),rgba(0,255,0,0.02),rgba(0,0,255,0.06))]"
+  },
+  "layout_strategies": {
+    "dashboard_grid": "grid grid-cols-1 md:grid-cols-12 gap-6 p-6",
+    "pipeline_container": "relative w-full h-[400px] overflow-hidden bg-black/50 border border-white/10 rounded-xl",
+    "agent_split_view": "grid grid-cols-1 lg:grid-cols-3 gap-6 h-[600px]",
+    "card_container": "bg-card text-card-foreground rounded-xl border border-border shadow-sm p-6"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_15px_rgba(14,165,233,0.4)] transition-all duration-300 font-heading uppercase tracking-wider",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 font-heading uppercase tracking-wider",
+      "outline": "border border-input bg-background hover:bg-accent hover:text-accent-foreground font-heading uppercase tracking-wider",
+      "ghost": "hover:bg-accent hover:text-accent-foreground"
+    },
+    "cards": {
+      "default": "rounded-xl border border-border bg-card text-card-foreground shadow-sm",
+      "glass": "rounded-xl border border-white/10 bg-black/40 backdrop-blur-md text-white"
+    },
+    "inputs": {
+      "default": "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 font-mono"
+    },
+    "badges": {
+      "default": "inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 font-mono uppercase tracking-wider",
+      "status_running": "border-transparent bg-primary text-primary-foreground shadow-[0_0_10px_rgba(14,165,233,0.5)] animate-pulse",
+      "status_success": "border-transparent bg-green-500/20 text-green-400 border-green-500/50",
+      "status_failed": "border-transparent bg-red-500/20 text-red-400 border-red-500/50"
+    }
+  },
+  "motion": {
+    "delays": {
+      "agent_step": 2000,
+      "network_request": 1500,
+      "typing_speed": 50
+    },
+    "animations": {
+      "fade_in": "animate-in fade-in duration-500",
+      "slide_up": "animate-in slide-in-from-bottom-4 duration-500",
+      "pulse_glow": "animate-pulse",
+      "spin_slow": "animate-spin-slow"
+    }
+  },
+  "image_urls": {
+    "backgrounds": [
+      "https://images.unsplash.com/photo-1746470427577-3520a681deab?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwxfHxmdXR1cmlzdGljJTIwZGlnaXRhbCUyMG5ldHdvcmslMjBhYnN0cmFjdCUyMGJsdWUlMjBwdXJwbGV8ZW58MHx8fHwxNzY1OTc0MDgzfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1746470427657-eb0b0115455f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwyfHxmdXR1cmlzdGljJTIwZGlnaXRhbCUyMG5ldHdvcmslMjBhYnN0cmFjdCUyMGJsdWUlMjBwdXJwbGV8ZW58MHx8fHwxNzY1OTc0MDgzfDA&ixlib=rb-4.1.0&q=85"
+    ],
+    "avatars": {
+      "sales_agent": "https://images.unsplash.com/photo-1633957897986-70e83293f3ff?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxyb2JvdCUyMGF2YXRhciUyMGZ1dHVyaXN0aWMlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjU5NzQwODV8MA&ixlib=rb-4.1.0&q=85",
+      "tech_agent": "https://images.unsplash.com/photo-1673255745677-e36f618550d1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwyfHxyb2JvdCUyMGF2YXRhciUyMGZ1dHVyaXN0aWMlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjU5NzQwODV8MA&ixlib=rb-4.1.0&q=85",
+      "pricing_agent": "https://images.unsplash.com/photo-1680355466499-39701c0be79f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwzfHxyb2JvdCUyMGF2YXRhciUyMGZ1dHVyaXN0aWMlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjU5NzQwODV8MA&ixlib=rb-4.1.0&q=85",
+      "main_agent": "https://images.unsplash.com/photo-1615843423179-bea071facf96?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHw0fHxyb2JvdCUyMGF2YXRhciUyMGZ1dHVyaXN0aWMlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjU5NzQwODV8MA&ixlib=rb-4.1.0&q=85"
+    },
+    "team": [
+      "https://images.unsplash.com/photo-1758691737217-77302c5f988f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBvZmZpY2UlMjB0ZWFtJTIwbWVldGluZyUyMGRpdmVyc2V8ZW58MHx8fHwxNzY1OTc0MDg2fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1758691736975-9f7f643d178e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBvZmZpY2UlMjB0ZWFtJTIwbWVldGluZyUyMGRpdmVyc2V8ZW58MHx8fHwxNzY1OTc0MDg2fDA&ixlib=rb-4.1.0&q=85"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Install 'lucide-react', 'framer-motion', 'recharts', 'react-flow-renderer' (or similar for nodes).",
+    "2. THEME: Apply the CSS variables to 'index.css' immediately. Force dark mode by adding 'dark' class to html/body.",
+    "3. LAYOUT: Build the 'DashboardLayout' component first with a fixed sidebar and top nav.",
+    "4. PIPELINE: Create a 'WorkflowCanvas' component that visualizes the n8n steps (Trigger -> Sales -> Tech -> Pricing -> Final).",
+    "5. STATE: Use a global state (Context or Zustand) to manage the 'activeStep' of the RFP process.",
+    "6. SIMULATION: Create a 'SimulationEngine' hook that cycles through steps with realistic delays (2-3s) and updates the UI state.",
+    "7. AGENTS: Each agent view must have a 'Terminal/Log' window showing 'Thinking...' logs.",
+    "8. MOCK DATA: Create a 'mock_rfps.js' file with 3 realistic RFP scenarios (e.g., 'Enterprise CRM Migration', 'Cloud Security Audit', 'AI Chatbot Implementation').",
+    "9. CRITICAL: Do not use 'alert()' or native confirms. Use Shadcn 'Dialog' or 'Sonner' toasts.",
+    "10. ACCESSIBILITY: Ensure all interactive elements have 'data-testid' attributes."
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition. Eg: 'transition: all'. This results in breaking transforms.",
+    "You MUST NOT center align the app container.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations.",
+    "NEVER use AI assistant Emoji characters like 🤖 for icons. Use Lucide icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations.",
+    "Components MUST use named exports.",
+    "Pages MUST use default exports.",
+    "Use 'sonner' for toasts."
+  ]
+}
